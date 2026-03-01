@@ -4,7 +4,7 @@ A Python MCP server that gives Claude access to PM workflow data (sprints, roadm
 
 **No API keys required.** Runs entirely on synthetic fixture data representing a fictional product team ("Petal & Co"). Designed to be forked and connected to a real Linear or Jira workspace privately.
 
-![Demo of Claude answering a sprint question using the MCP server](Demo-mcp.jpg)
+<img src="Demo-mcp.jpg" alt="Demo of Claude answering a sprint question using the MCP server" width="50%">
 
 ---
 
