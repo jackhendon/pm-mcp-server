@@ -1,0 +1,12 @@
+[project]
+name = "pm-mcp-server"
+version = "0.1.0"
+description = "A PM-workflow-oriented MCP server exposing sprint, roadmap, and issue tools to Claude"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.26.0",
+    "python-dotenv>=1.2.1",
+]
+
+[project.scripts]
+pm-mcp-server = "server:main"
